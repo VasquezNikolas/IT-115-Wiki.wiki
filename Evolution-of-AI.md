@@ -20,8 +20,8 @@ Expert systems, rule-based systems mimicking human decision-making, gained promi
 ## Resurgence with Machine Learning (1980s - 1990s):
 Focus shifted from rule-based systems to machine learning, employing statistical methods for pattern recognition.
 The rediscovery of backpropagation, a method for training neural networks, sparked renewed interest in AI.
-Rise of Practical Applications (1990s - 2010s):
 
+## Rise of Practical Applications (1990s - 2010s):
 AI applications found practical use in domains such as speech recognition, computer vision, and recommendation systems.
 Support vector machines, decision trees, and other machine learning algorithms gained popularity.
 Expert systems continued development, and AI technologies permeated various industries.
