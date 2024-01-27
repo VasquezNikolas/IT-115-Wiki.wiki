@@ -34,3 +34,7 @@ AI technologies are now widespread, influencing industries like healthcare, fina
 Ongoing research addresses challenges such as ethics, interpretability, and bias in AI systems.
 Continued advancements in AI hardware, algorithms, and interdisciplinary collaboration are expected to shape the future of AI, potentially moving towards more general and adaptable AI systems.
 The evolution of AI reflects a dynamic interplay of technological innovation, theoretical insights, and societal influences, with AI poised to play an increasingly integral role in shaping various aspects of human life.
+
+[Table of Contents](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Table-of-Contents)
+
+[Home Page](https://github.com/VasquezNikolas/IT-115-Wiki/wiki)
