@@ -13,7 +13,7 @@ A crucial part of AI ethics is transparency throughout the AI development proces
 Conclusion:
 As AI becomes more ingrained in our lives, ethical considerations should be at the front of its development. Addressing and fixing biases, ensuring transparency, and setting up systems for accountability are crucial. This creates need for a team effort involving tech experts, policymakers, and the public to navigate the tricky waters of AI ethics. By tackling these challenges, we can aim for a future where AI tech brings positive contributions- with ethical guidelines in mind or place.
 </p>
-<a href=”https://github.com/VasquezNikolas/IT-115-Wiki/blob/AI-and-Ethics/evolution_of_AI.txt”>
-The evolution of Artificial Intelligence</a>
-</body>
-</html>
+
+[Table of Contents](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Table-of-Contents)
+
+[Home Page](https://github.com/VasquezNikolas/IT-115-Wiki/wiki)
