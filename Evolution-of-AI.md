@@ -1,5 +1,3 @@
-# Evolution of AI
-
 ## Introduction
 The evolution of Artificial Intelligence (AI) has undergone significant stages, marked by milestones, breakthroughs, and shifts in paradigm. This journey can be delineated through various eras, each contributing to the current state and future trajectory of AI.
 
