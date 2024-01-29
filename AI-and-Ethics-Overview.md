@@ -1,5 +1,3 @@
-# AI and Ethics Overview
-
 ## Introduction
 Artificial Intelligence (AI) has become major in our tech-driven world, creating advancements in all parts of our world . But with this rise comes scrutiny of ethics tied to AI development and use. 
 
