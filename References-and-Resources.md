@@ -9,6 +9,8 @@
 - ["General Artificial Intelligence"](https://en.wikipedia.org/wiki/Generative_artificial_intelligence#)  from Wikipedia
 - ["Generative AI"](https://cloud.google.com/use-cases/generative-ai)  from Google.com
 - ["What is Generative AI"](https://www.nvidia.com/en-us/glossary/generative-ai/)  from nvidia.com
+- ["Artificial Intelligence (AI): What It Is and How It Is Used"](https://www.investopedia.com/terms/a/artificial-intelligence-ai.asp#:~:text=Artificial%20intelligence%20(AI)%20refers%20to,industries%20from%20finance%20to%20healthcare.)
+- []()
 
 [Table of Contents](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Table-of-Contents)
 
