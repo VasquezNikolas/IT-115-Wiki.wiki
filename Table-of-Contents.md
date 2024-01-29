@@ -1,5 +1,3 @@
-# Table of Contents
-
 1. [Home Page](https://github.com/VasquezNikolas/IT-115-Wiki/wiki)
 1. [AI and Ethics Overview - by Nikolas Vasquez](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/AI-and-Ethics-Overview)
 1. [Evolution of AI - by Abel Mengstu](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Evolution-of-AI)
