@@ -4,7 +4,7 @@
 1. Abel Mengstu
 1. Christian Velez: [GitHub](https://github.com/ChristianVelezW) Email or Slack to Christian.VelezWit1@seattlecolleges.edu
 1. Selamawit Tesfaye
-1. Taylor Spisak
+1. Taylor Spisak [GitHub](https://github.com/taylorspisak) Email or Slack to Taylorspissak@gmail.com
 
 [Table of Contents](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Table-of-Contents)
 
