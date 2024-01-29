@@ -1,5 +1,3 @@
-# Generative AI
-
 ## What is Generative AI?
 Generative AI or generative artificial intelligence refers to the use of AI to create new content, like text, images, music, audio, and videos.
 
