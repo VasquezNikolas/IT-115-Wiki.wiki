@@ -6,7 +6,8 @@
 
 ## [Future Considerations For AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Future-Considerations-For-AI)
 - ["DOD Releases AI adoption strategy"](https://www.defense.gov/News/News-Stories/Article/Article/3578219/dod-releases-ai-adoption-strategy/)
-- (https://www.jnj.com/innovation/artificial-intelligence-in-healthcare?utm_source=bing&utm_medium=cpc&utm_campaign=BI-USA-ENG-PS-Corporate+Equity-GP-EX-RN-NB_STORIES_ARTIFICIAL+INTELLIGENCE&utm_content=AI+-+Healthcare&utm_term=ai+in+healthcare&gclid=76c5b4e29dd61c84d90ad15a923fba99&gclsrc=3p.ds&msclkid=76c5b4e29dd61c84d90ad15a923fba99.)
+- [AI in healthcare](https://www.jnj.com/innovation/artificial-intelligence-in-healthcare?utm_source=bing&utm_medium=cpc&utm_campaign=BI-USA-ENG-PS-Corporate+Equity-GP-EX-RN-NB_STORIES_ARTIFICIAL+INTELLIGENCE&utm_content=AI+-+Healthcare&utm_term=ai+in+healthcare&gclid=76c5b4e29dd61c84d90ad15a923fba99&gclsrc=3p.ds&msclkid=76c5b4e29dd61c84d90ad15a923fba99.)
+- ["Neuralink"](https://neuralink.com/blog/)
 
 ## [Generative AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Generative-AI)
 - ["What is generative AI? Everything you need to know."](https://www.techtarget.com/searchenterpriseai/definition/generative-AI#:~:text=Generative%20AI%20focuses%20on%20creating,many%20types%20of%20new%20outputs.)  by George Lawton
