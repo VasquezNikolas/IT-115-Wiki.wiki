@@ -5,6 +5,7 @@
 ## [Evolution of AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Evolution-of-AI)
 
 ## [Future Considerations For AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Future-Considerations-For-AI)
+- ["DOD Releases AI adoption strategy"] (https://www.defense.gov/News/News-Stories/Article/Article/3578219/dod-releases-ai-adoption-strategy/)
 
 ## [Generative AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Generative-AI)
 - ["What is generative AI? Everything you need to know."](https://www.techtarget.com/searchenterpriseai/definition/generative-AI#:~:text=Generative%20AI%20focuses%20on%20creating,many%20types%20of%20new%20outputs.)  by George Lawton
