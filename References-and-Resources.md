@@ -6,6 +6,8 @@
 
 ## [Evolution of AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Evolution-of-AI)
 
+## [Future Considerations For AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Future-Considerations-For-AI)
+
 ## [Generative AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Generative-AI)
 - ["What is generative AI? Everything you need to know."](https://www.techtarget.com/searchenterpriseai/definition/generative-AI#:~:text=Generative%20AI%20focuses%20on%20creating,many%20types%20of%20new%20outputs.)  by George Lawton
 - ["General Artificial Intelligence"](https://en.wikipedia.org/wiki/Generative_artificial_intelligence#)  from Wikipedia
