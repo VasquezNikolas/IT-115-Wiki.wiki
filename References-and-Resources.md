@@ -1,5 +1,3 @@
-# References and Resources
-
 ## [AI and Ethics Overview](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/AI-and-Ethics-Overview)
 - ["Artificial Intelligence (AI): What It Is and How It Is Used"](https://www.investopedia.com/terms/a/artificial-intelligence-ai.asp#:~:text=Artificial%20intelligence%20(AI)%20refers%20to,industries%20from%20finance%20to%20healthcare.)
 - ["Coded Bias"](https://www.netflix.com/title/81328723)
