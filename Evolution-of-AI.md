@@ -35,6 +35,23 @@ Ongoing research addresses challenges such as ethics, interpretability, and bias
 Continued advancements in AI hardware, algorithms, and interdisciplinary collaboration are expected to shape the future of AI, potentially moving towards more general and adaptable AI systems.
 The evolution of AI reflects a dynamic interplay of technological innovation, theoretical insights, and societal influences, with AI poised to play an increasingly integral role in shaping various aspects of human life.
 
+References 
+McCarthy, J. (1956). Proposal for the Dartmouth Summer Research Project on Artificial Intelligence. Retrieved from
+https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904 
+
+Newell, A., & Simon, H. A. (n.d.). The Logic Theorist. Retrieved from
+https://www.researchgate.net/publication/276216226_Newell_and_Simon's_Logic_Theorist_Historical_Background_and_Impact_on_Cognitive_Modeling
+
+Turing, A. M. (1950). Computing Machinery and Intelligence. Mind, 59(236), 433-460.
+
+This is Alan Turing's seminal paper where he introduces the famous "Turing Test" and discusses machine intelligence
+https://medium.com/@jetnew/a-summary-of-alan-m-turings-computing-machinery-and-intelligence-fd714d187c0b
+Silver, D., et al. (2016). Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm. Nature, 529(7587), 484-489.
+
+The AlphaGo and AlphaZero projects, led by DeepMind, showcase advancements in reinforcement learning and AI's ability to master complex games
+https://gwern.net/doc/reinforcement-learning/model/alphago/2018-silver.pdf
+
+
 [Table of Contents](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Table-of-Contents)
 
 [Home Page](https://github.com/VasquezNikolas/IT-115-Wiki/wiki)
