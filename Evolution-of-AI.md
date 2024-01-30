@@ -36,6 +36,7 @@ Continued advancements in AI hardware, algorithms, and interdisciplinary collabo
 The evolution of AI reflects a dynamic interplay of technological innovation, theoretical insights, and societal influences, with AI poised to play an increasingly integral role in shaping various aspects of human life.
 
 References 
+
 McCarthy, J. (1956). Proposal for the Dartmouth Summer Research Project on Artificial Intelligence. Retrieved from
 https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904 
 
