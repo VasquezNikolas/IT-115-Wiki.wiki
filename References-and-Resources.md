@@ -3,6 +3,10 @@
 - ["Coded Bias"](https://www.netflix.com/title/81328723) - a Shalini Kantayya film
 
 ## [Evolution of AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Evolution-of-AI)
+- [Proposal for the Dartmouth Summer Research Project on Artificial Intelligence.](https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1904) - by McCarthy, J
+- [The Logic Theorist.](https://www.researchgate.net/publication/276216226_Newell_and_Simon's_Logic_Theorist_Historical_Background_and_Impact_on_Cognitive_Modeling) - by Newell, A., & Simon, H. A.
+- [Computing Machinery and Intelligence. Mind, 59(236), 433-460.](https://medium.com/@jetnew/a-summary-of-alan-m-turings-computing-machinery-and-intelligence-fd714d187c0b) - by Turing, A. M., Silver, D., et al.
+- [The AlphaGo and AlphaZero projects, led by DeepMind, showcase advancements in reinforcement learning and AI's ability to master complex games](https://gwern.net/doc/reinforcement-learning/model/alphago/2018-silver.pdf)
 
 ## [Future Considerations For AI](https://github.com/VasquezNikolas/IT-115-Wiki/wiki/Future-Considerations-For-AI)
 - ["DOD Releases AI adoption strategy"](https://www.defense.gov/News/News-Stories/Article/Article/3578219/dod-releases-ai-adoption-strategy/) - by Joseph Clark
